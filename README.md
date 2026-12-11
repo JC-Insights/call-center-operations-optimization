@@ -112,7 +112,3 @@ Python · pandas · NumPy · Exploratory Data Analysis · Data Quality · KPI De
 Business Operations & Analytics | Process Improvement | Data Analysis & Reporting
 
 *This README describes the revised analysis, not the original bootcamp findings. All numerical results are conditional on the documented data definitions and assumptions.*
-
-
-Juan Carlos Vértiz Millán  
-Data Analyst | Python • SQL • Power BI
