@@ -4,7 +4,7 @@
 
 **Academic portfolio project | Business Operations & Analytics**
 
-> 📌 **Project at a glance:** Revisited an academic call center dataset to distinguish activity records from actual call volumes, improve KPI definitions, investigate missing operator identifiers, and identify questions for operational follow-up. **No operational intervention, individual performance assessment, or financial impact was demonstrated.**
+> 📌 **Project at a glance:** Revisited an academic call center dataset to distinguish activity records from actual call volumes, improve KPI Definitions, investigate missing operator identifiers, and identify questions for operational follow-up. **No operational intervention, individual performance assessment, or financial impact was demonstrated.**
 
 ---
 
@@ -36,19 +36,19 @@ The revised analysis focuses on:
 
 ## 🧠 Analytical Approach
 
-**01 | Data understanding & quality**  
+**01 | Data Understanding & Quality**  
 Reviewed schema, missing values, duplicate rows and units of measurement. Exact duplicates were retained because the source has no event-level identifier that proves they are erroneous.
 
-**02 | KPI definition**  
+**02 | KPI Definition**  
 Calculated volume-weighted indicators using `calls_count` instead of treating each row as a single call. This assumes the row-level `is_missed_call` flag applies to all calls represented by that row; the source data dictionary must confirm this.
 
-**03 | Date handling**  
+**03 | Date Handling**  
 Preserved the original local calendar date. Source timestamps occur at midnight `+03:00`, so converting to UTC would create a misleading 21:00 pattern on the previous day. No hourly staffing recommendation is supported.
 
-**04 | Exploratory operational screening**  
+**04 | Exploratory Operational Screening**  
 Calculated inbound missed-call rate and hold seconds per call for operator IDs with sufficient data (at least 10 calls and three distinct active calendar days). Applied illustrative 70th-percentile thresholds to **both** metrics to identify records for contextual review, not to rate people.
 
-**05 | Interpretation & limitations**  
+**05 | Interpretation & Limitations**  
 Checked threshold sensitivity and descriptive correlation. Avoided circular statistical confirmation and causal claims.
 
 ## 📊 Key Findings
@@ -133,3 +133,5 @@ To rerun the revised notebook, place `telecom_dataset_new.csv` beside it and use
 
 **Juan Carlos Vértiz Millán**  
 *Business Operations & Analytics | Process Improvement | Data Analysis & Reporting*
+
+*Part of JC Insights | Personal Analytics Portfolio*
