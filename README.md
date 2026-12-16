@@ -36,7 +36,7 @@ The revised analysis focuses on:
 
 ## 🧠 Analytical Approach
 
-**01 | Data Understanding & Quality**  
+**01 | Data Understanding & Quality**
 Reviewed schema, missing values, duplicate rows and units of measurement. Exact duplicates were retained because the source has no event-level identifier that proves they are erroneous.
 
 **02 | KPI Definition**  
@@ -131,7 +131,8 @@ To rerun the revised notebook, place `telecom_dataset_new.csv` beside it and use
 
 ### 👤 Author
 
-**Juan Carlos Vértiz Millán**  
+**Juan Carlos Vértiz Millán**
+
 *Business Operations & Analytics | Process Improvement | Data Analysis & Reporting*
 
 *Part of JC Insights | Personal Analytics Portfolio*
