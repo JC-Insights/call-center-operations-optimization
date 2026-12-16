@@ -36,7 +36,7 @@ The revised analysis focuses on:
 
 ## 🧠 Analytical Approach
 
-**01 | Data Understanding & Quality**
+**01 | Data Understanding & Quality**  
 Reviewed schema, missing values, duplicate rows and units of measurement. Exact duplicates were retained because the source has no event-level identifier that proves they are erroneous.
 
 **02 | KPI Definition**  
